@@ -1,0 +1,52 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/fedora.txt",
+    "color": {
+      "1": "#590d22"
+    },
+    "padding": {
+      "top": 2,
+      "left": 7,
+      "right": 14
+    }
+  },
+  "display": {
+    "color": {
+      "title": "#590d22",
+      "keys": "#800f2f",
+      "output": "#a4133c",
+      "separator": "#ff4d6d"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    {
+      "type": "OS",
+      "key": "Distro"
+    },
+    "kernel",
+    "host",
+    "break",
+    "uptime",
+    "packages",
+    "shell",
+    "terminal",
+    "break",
+    "memory",
+    "disk",
+    "battery",
+    "cpu",
+    "gpu",
+    "break",
+    {
+      "type": "de",
+      "key": "Desktop"
+    },
+    "theme",
+    "icons",
+    "font"
+  ]
+}
