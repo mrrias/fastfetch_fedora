@@ -22,7 +22,7 @@
   },
   "modules": [
     "title",
-    "separator",
+    "break",
     {
       "type": "OS",
       "key": "Distro"
