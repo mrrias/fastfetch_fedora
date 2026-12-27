@@ -21,7 +21,10 @@
     }
   },
   "modules": [
-    "title",
+    {
+      "type": "title",
+      "format": "{user-name-colored} {#title}@{#} {host-name-colored}"
+    },
     "break",
     {
       "type": "OS",
